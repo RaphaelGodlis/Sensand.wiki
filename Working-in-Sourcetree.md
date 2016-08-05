@@ -19,3 +19,15 @@ If master has been updated it should look something like this (imagine it's mast
 
 ![](https://i.gyazo.com/a8bd58b9f343329c2f260ea79584cd55.png) 
 
+The down arrow means that your local is behind the remote. To update, click pull. If master is behind, always pull. As it is best to create branches with master being up to date. 
+
+
+**Now comes branching**
+
+When on the master branch, select the branch button and it should look something like this:
+
+![](https://i.gyazo.com/9a9838bd26d6c5b2bdad13f9d10f3f00.png)
+
+Select create branch. The number after the hashtag should be the same one as the Github issue you are addressing. That way the [[Waffle]] cards can be updated automatically.
+
+OK now your branch has been made, next is how stage [[commits|Making Commits and Pushing to Origin]] and make commits.
