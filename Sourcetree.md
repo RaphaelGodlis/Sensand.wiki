@@ -6,5 +6,9 @@ When setting up, sign in with your github account but don't [[clone|How to Clone
 
 At one point it'll ask you for an SSH key, click no.
 
+Once Sourcetree is set up it should look something like this:
+
+![](http://i.stack.imgur.com/CRf9S.png)
+
 Now we'll get onto [[cloning|How to Clone]] the [[Sensand|Home]] repository.
 
