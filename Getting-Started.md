@@ -16,4 +16,4 @@ You also need to join the Sensand waffle account which is an extension of github
 * https://waffle.io/RaphaelGodlis/Sensand/join
 
 
-Once these programs are installed, you'll need to understand how [[Sourcetree]] works. 
+Once these programs are installed, you'll next need to understand how [[Sourcetree]] works. 
