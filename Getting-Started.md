@@ -10,6 +10,11 @@ The first thing you need to do is to download the following programs:
 
 * [Visual Studio ](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 
+* Some sort of screenshot tool to show work or if you have issues. I personally like [Gyazo](https://gyazo.com/download?lang=en)
+
+
+***
+
 
 You also need to join the Sensand waffle account which is an extension of github. This will be your main interaction with github. 
 
