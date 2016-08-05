@@ -1,0 +1,19 @@
+# Getting Started
+***
+
+
+The first thing you need to do is to download the following programs:
+
+* [Unreal Engine 4](https://accounts.unrealengine.com/register/index?response_type=code&state=%2Fdownload%3Fdismiss%3Dhttps%253A%252F%252Fwww.unrealengine.com%252F&client_id=43e2dea89b054198a703f6199bee6d5b)
+
+* [Sourcetree](https://www.sourcetreeapp.com/download/)
+
+* [Visual Studio ](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+
+
+You also need to join the Sensand waffle account which is an extension of github. This will be your main interaction with github. 
+
+* https://waffle.io/RaphaelGodlis/Sensand/join
+
+
+Once these programs are installed, you'll need to understand how [[Sourcetree]] works. 
