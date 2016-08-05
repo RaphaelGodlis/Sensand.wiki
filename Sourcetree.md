@@ -6,5 +6,5 @@ When setting up, sign in with your github account but don't [[clone|How to Clone
 
 At one point it'll ask you for an SSH key, click no.
 
-Now we'll get onto [[cloning|How to Clone]] the Sensand repository.
+Now we'll get onto [[cloning|How to Clone]] the [[Sensand|Home]] repository.
 
