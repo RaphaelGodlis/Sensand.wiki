@@ -16,7 +16,7 @@ The first thing you need to do is to download the following programs:
 ***
 
 
-You also need to join the Sensand waffle account which is an extension of github. This will be your main interaction with github. 
+You also need to join the Sensand waffle page which is an extension of github. This will be how you'll be checking your work assignments and to create issues you feel need to be made. 
 
 * https://waffle.io/RaphaelGodlis/Sensand/join
 
